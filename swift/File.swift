@@ -3,5 +3,5 @@ let apples = count % 100 >= 5 && count % 100 <= 20 ? "яблок" : count % 10 =
 let result = "В корзине \(count) \(apples)"
 print(result)
 
-let arr: [Int] = [1, 2, 3, 4, 5, 6, 7]
-print(arr.isEmpty ? "" : arr.max()! - arr.min()!)
+let array: [Int] = [1, 8, 4, 10, -254, 800, 1005, 12, -2, 32]
+print(array.isEmpty ? "" : array.max()! - array.min()!)
