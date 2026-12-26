@@ -2,3 +2,6 @@ let count = 154
 let apples = count % 100 >= 5 && count % 100 <= 20 ? "яблок" : count % 10 == 1 ? "яблоко" : count % 10 >= 2 && count % 10 <= 4 ? "яблока" : "яблок"
 let result = "В корзине \(count) \(apples)"
 print(result)
+
+let array: [Int] = [1, 8, 4, 10, -254, 800, 1005, 12, -2, 32]
+print(array.isEmpty ? "" : array.max()! - array.min()!)
