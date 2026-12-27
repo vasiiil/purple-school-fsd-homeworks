@@ -24,3 +24,13 @@ do {
 	}
 	print("В корзине \(count) \(apples)")
 }
+
+do {
+	func getTextSize(str: String, completion: (Int) -> Void) {
+		completion(str.count)
+	}
+	
+	getTextSize(str: "Привет!") { length in
+		print("Длина строки: \(length)")
+	}
+}
