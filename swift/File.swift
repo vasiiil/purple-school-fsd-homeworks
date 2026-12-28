@@ -45,3 +45,22 @@ do {
 	let result = numbers.flatMap { $0 }.flatMap { $0 }.reduce(0) { $0 + $1 }
 	print(result)
 }
+
+do {
+	 class Circle {
+			private var radius: Int
+			
+			init(radius: Int) {
+					self.radius = radius
+			}
+			
+			public func area() -> Double {
+					return Double.pi * pow(Double(self.radius), 2.0)
+			}
+	}
+	
+	let circle = Circle(radius: 10)
+	let area = circle.area()
+	print(area)
+
+}
