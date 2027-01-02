@@ -62,5 +62,21 @@ do {
 	let circle = Circle(radius: 10)
 	let area = circle.area()
 	print(area)
+}
 
+do {
+	enum AdultError: Error {
+		case NotAdult
+	}
+
+	func verifyAge(_ age: UInt) throws -> Bool {
+		if age < 18 {
+			throw AdultError.NotAdult
+		}
+
+		return true
+	}
+
+	print((try? verifyAge(20)) ?? false)
+	print((try? verifyAge(15)) ?? false)
 }
